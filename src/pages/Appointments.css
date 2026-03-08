@@ -1,0 +1,29 @@
+.appt-list { display: flex; flex-direction: column; gap: 1rem; padding-bottom: 3rem; }
+.appt-card {
+  background: white; border-radius: 16px; padding: 1.5rem 2rem;
+  display: flex; align-items: center; gap: 1.5rem;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.05);
+  border-left: 4px solid var(--teal);
+  transition: box-shadow 0.2s;
+}
+.appt-card:hover { box-shadow: 0 4px 20px rgba(0,0,0,0.1); }
+.appt-card.cancelled { border-left-color: var(--red); opacity: 0.7; }
+.appt-card.completed { border-left-color: var(--gold); }
+
+.appt-date {
+  text-align: center; background: var(--cream);
+  border-radius: 12px; padding: 0.8rem 1rem; min-width: 65px;
+}
+.appt-day { font-size: 1.8rem; font-weight: 700; line-height: 1; color: var(--teal); }
+.appt-month { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); }
+
+.appt-info { flex: 1; }
+.appt-info h3 { font-size: 1rem; font-weight: 600; margin-bottom: 0.3rem; }
+.appt-info p { color: var(--muted); font-size: 0.85rem; }
+
+.appt-right { display: flex; flex-direction: column; align-items: flex-end; }
+
+@media (max-width: 600px) {
+  .appt-card { flex-wrap: wrap; }
+  .appt-right { flex-direction: row; gap: 0.5rem; align-items: center; }
+}

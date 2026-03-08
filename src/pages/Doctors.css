@@ -1,0 +1,30 @@
+.doctors-hero {
+  background: linear-gradient(135deg, var(--deep) 0%, #16213E 100%);
+  color: white; text-align: center; padding: 4rem 2rem 3rem;
+}
+.doctors-hero h1 { font-family: 'Playfair Display', serif; font-size: 2.5rem; margin-bottom: 0.5rem; }
+.doctors-hero p { opacity: 0.7; margin-bottom: 2rem; }
+
+.search-bar { display: flex; gap: 0.8rem; max-width: 680px; margin: 0 auto; flex-wrap: wrap; }
+.search-bar input {
+  flex: 1; min-width: 160px; padding: 0.85rem 1.2rem;
+  border: none; border-radius: 10px; font-size: 0.95rem;
+  font-family: inherit; outline: none; color: var(--deep);
+}
+
+.doctor-card { cursor: pointer; }
+.dc-header { display: flex; gap: 1rem; align-items: flex-start; margin-bottom: 1rem; }
+.dc-avatar {
+  width: 58px; height: 58px; border-radius: 16px;
+  background: linear-gradient(135deg, var(--teal), var(--teal-light));
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1.6rem; flex-shrink: 0;
+}
+.dc-header h3 { font-family: 'Playfair Display', serif; font-size: 1rem; margin-bottom: 0.2rem; }
+.dc-spec { color: var(--teal); font-size: 0.85rem; font-weight: 600; }
+.dc-loc { color: var(--muted); font-size: 0.8rem; margin-top: 0.2rem; }
+.dc-tags { display: flex; gap: 0.5rem; flex-wrap: wrap; margin-bottom: 1rem; }
+.dc-footer { display: flex; justify-content: space-between; align-items: center; }
+.dc-fee { font-size: 1.1rem; font-weight: 700; }
+.dc-fee span { font-size: 0.8rem; font-weight: 400; color: var(--muted); }
+.dc-rating { color: var(--gold); font-size: 0.85rem; font-weight: 600; }
