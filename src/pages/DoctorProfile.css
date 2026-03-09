@@ -1,0 +1,129 @@
+.dp-page { background: var(--cream); padding-bottom: 4rem; }
+
+.dp-breadcrumb {
+  font-size: 0.85rem; color: var(--muted); padding: 1.5rem 0 0;
+}
+.dp-breadcrumb a { color: var(--teal); text-decoration: none; }
+.dp-breadcrumb a:hover { text-decoration: underline; }
+
+/* Layout */
+.dp-layout {
+  display: grid; grid-template-columns: 1fr 300px; gap: 2rem;
+  margin-top: 1.5rem; align-items: start;
+}
+
+/* Header card */
+.dp-header {
+  display: flex; gap: 2rem; align-items: flex-start;
+}
+.dp-avatar {
+  width: 100px; height: 100px; border-radius: 20px;
+  background: linear-gradient(135deg, var(--teal), var(--teal-light));
+  display: flex; align-items: center; justify-content: center;
+  font-size: 3rem; flex-shrink: 0;
+}
+.dp-name-row {
+  display: flex; align-items: center; gap: 0.8rem; flex-wrap: wrap; margin-bottom: 0.3rem;
+}
+.dp-name-row h1 { font-family: 'Playfair Display', serif; font-size: 1.7rem; }
+.dp-spec { color: var(--teal); font-size: 0.95rem; font-weight: 600; margin-bottom: 0.25rem; }
+.dp-exp { color: var(--muted); font-size: 0.88rem; margin-bottom: 0.5rem; }
+.dp-rating-row { display: flex; align-items: center; gap: 0.4rem; margin-bottom: 0.8rem; }
+.dp-rating-num { font-weight: 700; font-size: 1rem; color: var(--deep); }
+.dp-review-ct { font-size: 0.85rem; color: var(--muted); }
+.dp-chips { display: flex; gap: 0.5rem; flex-wrap: wrap; }
+
+/* Sections */
+.dp-section { margin-bottom: 1.2rem; }
+.dp-section-title { font-family: 'Playfair Display', serif; font-size: 1.2rem; margin-bottom: 1rem; }
+.dp-bio { color: var(--muted); line-height: 1.8; font-size: 0.95rem; }
+
+/* Clinic info */
+.dp-clinic-info { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+.dp-clinic-item { display: flex; gap: 0.8rem; align-items: flex-start; }
+.dp-clinic-icon { font-size: 1.4rem; }
+.dp-clinic-label { font-size: 0.78rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.5px; font-weight: 600; margin-bottom: 0.2rem; }
+.dp-clinic-value { font-size: 0.9rem; font-weight: 500; color: var(--deep); }
+.dp-fee-val { font-size: 1.1rem; font-weight: 700; color: var(--teal); }
+
+/* Days */
+.dp-days {
+  display: flex; gap: 0.5rem; overflow-x: auto; padding-bottom: 0.5rem; margin-bottom: 1.2rem;
+}
+.dp-day-btn {
+  flex-shrink: 0; display: flex; flex-direction: column; align-items: center;
+  padding: 0.7rem 1rem; border-radius: 12px; border: 1.5px solid var(--border);
+  background: white; cursor: pointer; font-family: 'DM Sans', sans-serif;
+  transition: all 0.2s; min-width: 68px;
+}
+.dp-day-btn:hover { border-color: var(--teal); color: var(--teal); }
+.dp-day-btn.active { background: var(--teal); color: white; border-color: var(--teal); }
+.dp-day-name { font-size: 0.75rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.5px; }
+.dp-day-date { font-size: 0.85rem; margin-top: 0.25rem; }
+
+/* Slots */
+.dp-slot-section { margin-bottom: 1rem; }
+.dp-slot-label { font-size: 0.8rem; font-weight: 700; color: var(--muted); text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 0.5rem; }
+.dp-slots { display: flex; gap: 0.5rem; flex-wrap: wrap; }
+.dp-slot {
+  padding: 0.45rem 0.9rem; border-radius: 8px; border: 1.5px solid var(--border);
+  background: white; cursor: pointer; font-size: 0.85rem;
+  font-family: 'DM Sans', sans-serif; transition: all 0.15s; color: var(--deep);
+}
+.dp-slot:hover:not(.unavailable) { border-color: var(--teal); color: var(--teal); }
+.dp-slot.selected { background: var(--teal); color: white; border-color: var(--teal); }
+.dp-slot.unavailable { opacity: 0.35; cursor: not-allowed; }
+
+/* Reviews */
+.dp-reviews { display: flex; flex-direction: column; gap: 1.2rem; }
+.dp-review { padding-bottom: 1.2rem; border-bottom: 1px solid var(--border); }
+.dp-review:last-child { border-bottom: none; }
+.dr-header { display: flex; align-items: center; gap: 0.8rem; margin-bottom: 0.6rem; }
+.dr-avatar {
+  width: 38px; height: 38px; border-radius: 50%;
+  background: linear-gradient(135deg, var(--teal), var(--teal-light));
+  color: white; display: flex; align-items: center; justify-content: center;
+  font-weight: 700; font-size: 0.9rem; flex-shrink: 0;
+}
+.dr-name { font-weight: 700; font-size: 0.9rem; }
+.dr-date { font-size: 0.78rem; color: var(--muted); }
+.dr-stars { margin-left: auto; color: #f59e0b; font-size: 1rem; }
+.dr-comment { font-size: 0.9rem; color: var(--muted); line-height: 1.6; }
+
+/* Similar doctors */
+.dp-similar { margin-top: 1.5rem; }
+.dp-similar-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+.dp-sim-card {
+  text-decoration: none; color: var(--deep); text-align: center;
+  padding: 1.5rem 1rem;
+}
+.dsc-avatar { font-size: 2.5rem; margin-bottom: 0.5rem; }
+.dsc-name { font-weight: 700; font-size: 0.9rem; margin-bottom: 0.2rem; font-family: 'Playfair Display', serif; }
+.dsc-spec { color: var(--teal); font-size: 0.8rem; font-weight: 600; margin-bottom: 0.3rem; }
+.dsc-info { font-size: 0.8rem; color: var(--muted); margin-bottom: 0.2rem; }
+.dsc-rating { font-size: 0.8rem; color: #f59e0b; }
+
+/* Sticky booking sidebar */
+.dp-sidebar { position: sticky; top: 140px; }
+.dp-book-card h3 { font-family: 'Playfair Display', serif; font-size: 1.2rem; margin-bottom: 1rem; }
+.dpb-fee-row {
+  display: flex; gap: 1.5rem; margin-bottom: 1rem;
+  padding: 1rem; background: var(--cream); border-radius: 12px;
+}
+.dpb-fee-type { font-size: 0.78rem; color: var(--muted); text-transform: uppercase; font-weight: 600; margin-bottom: 0.2rem; }
+.dpb-fee { font-size: 1.2rem; font-weight: 700; color: var(--teal); }
+.dpb-selected {
+  background: rgba(10,110,114,0.08); color: var(--teal);
+  padding: 0.6rem 0.8rem; border-radius: 8px; font-size: 0.85rem;
+}
+.dpb-note { font-size: 0.75rem; color: var(--muted); text-align: center; margin-top: 0.8rem; }
+
+@media (max-width: 1024px) {
+  .dp-layout { grid-template-columns: 1fr; }
+  .dp-sidebar { position: static; }
+}
+@media (max-width: 768px) {
+  .dp-header { flex-direction: column; }
+  .dp-clinic-info { grid-template-columns: 1fr; }
+  .dp-similar-grid { grid-template-columns: 1fr; }
+}

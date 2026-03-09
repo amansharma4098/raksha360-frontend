@@ -21,6 +21,8 @@ export const getMe = () => API.get('/auth/me');
 // Doctors
 export const getDoctors = (params) => API.get('/doctors/', { params });
 export const getDoctor = (id) => API.get(`/doctors/${id}`);
+export const getDoctorSlots = (id, date) => API.get(`/doctors/${id}/slots`, { params: { date } });
+export const getDoctorReviews = (id) => API.get(`/doctors/${id}/reviews`);
 
 // Appointments
 export const bookAppointment = (data) => API.post('/appointments/', data);

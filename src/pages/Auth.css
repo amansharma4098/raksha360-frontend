@@ -9,6 +9,7 @@
   padding: 2.8rem; width: 100%; max-width: 440px;
   box-shadow: 0 20px 60px rgba(0,0,0,0.1);
 }
+.auth-card-wide { max-width: 520px; }
 
 .auth-logo {
   font-family: 'Playfair Display', serif;
@@ -22,7 +23,7 @@
   font-family: 'Playfair Display', serif;
   font-size: 1.8rem; margin-bottom: 0.3rem; text-align: center;
 }
-.auth-card > p { text-align: center; color: var(--muted); margin-bottom: 1.8rem; font-size: 0.9rem; }
+.auth-card > p { text-align: center; color: var(--muted); margin-bottom: 1.5rem; font-size: 0.9rem; }
 
 .auth-error {
   background: rgba(224,85,85,0.1); color: var(--red);
@@ -37,3 +38,80 @@
 }
 .auth-switch a { color: var(--teal); font-weight: 600; text-decoration: none; }
 .auth-switch a:hover { text-decoration: underline; }
+
+/* Role tabs */
+.auth-tabs {
+  display: flex; gap: 0.5rem; margin-bottom: 1.5rem;
+  background: var(--cream); border-radius: 12px; padding: 0.3rem;
+}
+.auth-tab {
+  flex: 1; padding: 0.6rem; border: none; border-radius: 10px;
+  background: transparent; font-family: 'DM Sans', sans-serif;
+  font-size: 0.9rem; font-weight: 600; cursor: pointer; color: var(--muted);
+  transition: all 0.2s;
+}
+.auth-tab.active { background: white; color: var(--teal); box-shadow: var(--shadow-sm); }
+
+/* Google button */
+.btn-google {
+  width: 100%; display: flex; align-items: center; justify-content: center; gap: 0.75rem;
+  padding: 0.8rem; border-radius: 10px; border: 1.5px solid var(--border);
+  background: white; font-family: 'DM Sans', sans-serif; font-size: 0.95rem; font-weight: 600;
+  cursor: pointer; color: var(--deep); transition: all 0.2s; margin-bottom: 1rem;
+}
+.btn-google:hover { border-color: var(--teal); box-shadow: var(--shadow-sm); }
+
+/* Divider */
+.auth-divider {
+  display: flex; align-items: center; gap: 0.8rem;
+  margin-bottom: 1.2rem; color: var(--muted); font-size: 0.85rem;
+}
+.auth-divider::before, .auth-divider::after { content: ''; flex: 1; height: 1px; background: var(--border); }
+
+/* Forgot password */
+.forgot-link { text-align: right; margin-top: 0.3rem; }
+.forgot-link a { font-size: 0.82rem; color: var(--teal); text-decoration: none; font-weight: 600; }
+.forgot-link a:hover { text-decoration: underline; }
+
+/* Password strength */
+.pw-strength {
+  display: flex; align-items: center; gap: 0.6rem; margin-top: 0.5rem;
+}
+.pw-bars { display: flex; gap: 3px; }
+.pw-bar { width: 36px; height: 4px; border-radius: 2px; transition: background 0.2s; }
+
+/* Role buttons */
+.role-btns { display: flex; gap: 0.5rem; }
+.role-btn {
+  flex: 1; padding: 0.6rem; border: 2px solid var(--border); border-radius: 10px;
+  background: white; font-family: 'DM Sans', sans-serif; font-size: 0.9rem; font-weight: 600;
+  cursor: pointer; color: var(--muted); transition: all 0.2s;
+}
+.role-btn.active { border-color: var(--teal); color: var(--teal); background: rgba(10,110,114,0.06); }
+
+/* 2-step form */
+.reg-steps {
+  display: flex; align-items: center; gap: 0.5rem;
+  margin-bottom: 1.5rem; font-size: 0.85rem;
+}
+.reg-step {
+  display: flex; align-items: center; gap: 0.4rem;
+  color: var(--muted); font-weight: 600;
+}
+.reg-step span {
+  width: 24px; height: 24px; border-radius: 50%;
+  background: var(--border); color: var(--muted);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 0.75rem; font-weight: 700;
+}
+.reg-step.active { color: var(--teal); }
+.reg-step.active span { background: var(--teal); color: white; }
+.reg-step-line { flex: 1; height: 2px; background: var(--border); }
+
+/* Form row */
+.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem; }
+
+@media (max-width: 480px) {
+  .auth-card { padding: 2rem 1.5rem; }
+  .form-row { grid-template-columns: 1fr; }
+}

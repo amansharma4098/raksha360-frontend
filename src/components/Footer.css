@@ -1,0 +1,63 @@
+.footer {
+  background: var(--deep);
+  color: rgba(255,255,255,0.7);
+  padding-top: 4rem;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr;
+  gap: 3rem;
+  padding-bottom: 3rem;
+}
+
+.footer-logo {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.6rem; font-weight: 700;
+  color: white; margin-bottom: 1rem;
+}
+.footer-logo span { color: var(--gold); }
+.footer-tagline { font-size: 0.88rem; line-height: 1.7; margin-bottom: 1.5rem; }
+
+.footer-social { display: flex; gap: 0.7rem; }
+.social-icon {
+  width: 36px; height: 36px; border-radius: 8px;
+  background: rgba(255,255,255,0.08); color: rgba(255,255,255,0.7);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 0.8rem; font-weight: 700; text-decoration: none;
+  transition: all 0.2s; border: 1px solid rgba(255,255,255,0.1);
+}
+.social-icon:hover { background: var(--teal); color: white; border-color: var(--teal); }
+
+.footer-col h4 {
+  font-size: 0.85rem; font-weight: 700; color: white;
+  text-transform: uppercase; letter-spacing: 0.8px;
+  margin-bottom: 1.2rem;
+}
+.footer-col ul { list-style: none; display: flex; flex-direction: column; gap: 0.7rem; }
+.footer-col ul li a {
+  color: rgba(255,255,255,0.6); text-decoration: none;
+  font-size: 0.88rem; transition: color 0.2s;
+}
+.footer-col ul li a:hover { color: white; }
+
+.footer-bottom {
+  border-top: 1px solid rgba(255,255,255,0.08);
+  padding: 1.2rem 0;
+}
+.footer-bottom-inner {
+  display: flex; justify-content: space-between; align-items: center;
+  font-size: 0.82rem; flex-wrap: wrap; gap: 0.5rem;
+}
+.footer-legal { display: flex; gap: 1.5rem; }
+.footer-legal a { color: rgba(255,255,255,0.5); text-decoration: none; transition: color 0.2s; }
+.footer-legal a:hover { color: white; }
+
+@media (max-width: 900px) {
+  .footer-grid { grid-template-columns: 1fr 1fr; gap: 2rem; }
+  .footer-brand { grid-column: 1 / -1; }
+}
+@media (max-width: 480px) {
+  .footer-grid { grid-template-columns: 1fr; }
+  .footer-bottom-inner { flex-direction: column; text-align: center; }
+}

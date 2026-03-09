@@ -1,27 +1,49 @@
-import { useState } from 'react';
-import { Link, useNavigate } from 'react-router-dom';
+import { useState, useEffect } from 'react';
+import { Link, useNavigate, useLocation } from 'react-router-dom';
 import { useAuth } from '../context/AuthContext';
 import './Navbar.css';
+
+const CITIES = ['Delhi','Mumbai','Bangalore','Chennai','Hyderabad','Kolkata','Pune'];
 
 export default function Navbar() {
   const { user, logoutUser } = useAuth();
   const navigate = useNavigate();
+  const location = useLocation();
   const [menuOpen, setMenuOpen] = useState(false);
+  const [scrolled, setScrolled] = useState(false);
+  const [city, setCity] = useState('Delhi');
 
-  const handleLogout = () => {
-    logoutUser();
-    navigate('/');
-  };
+  useEffect(() => {
+    const onScroll = () => setScrolled(window.scrollY > 10);
+    window.addEventListener('scroll', onScroll);
+    return () => window.removeEventListener('scroll', onScroll);
+  }, []);
+
+  useEffect(() => { setMenuOpen(false); }, [location]);
+
+  const handleLogout = () => { logoutUser(); navigate('/'); };
+
+  const isDoctor = user?.role === 'doctor';
 
   return (
-    <nav className="navbar">
-      <Link to="/" className="logo">Raksha<span>360</span></Link>
+    <nav className={`navbar ${scrolled ? 'scrolled' : ''}`}>
+      <div className="nav-brand">
+        <Link to="/" className="logo">Raksha<span>360</span></Link>
+        <div className="nav-city-sel">
+          <span>📍</span>
+          <select value={city} onChange={e => setCity(e.target.value)}>
+            {CITIES.map(c => <option key={c}>{c}</option>)}
+          </select>
+        </div>
+      </div>
 
       <div className={`nav-links ${menuOpen ? 'open' : ''}`}>
-        <Link to="/" onClick={() => setMenuOpen(false)}>Home</Link>
-        <Link to="/doctors" onClick={() => setMenuOpen(false)}>Find Doctors</Link>
-        {user && <Link to="/appointments" onClick={() => setMenuOpen(false)}>Appointments</Link>}
-        {user && <Link to="/health-records" onClick={() => setMenuOpen(false)}>Health Records</Link>}
+        <Link to="/doctors">Find Doctors</Link>
+        <Link to="/doctors?type=online">Video Consult</Link>
+        {user && !isDoctor && <Link to="/appointments">My Appointments</Link>}
+        {user && !isDoctor && <Link to="/health-records">Health Records</Link>}
+        {user && isDoctor && <Link to="/appointments">My Schedule</Link>}
+        {user && isDoctor && <Link to="/appointments">Dashboard</Link>}
       </div>
 
       <div className="nav-auth">
@@ -39,7 +61,7 @@ export default function Navbar() {
         )}
       </div>
 
-      <button className="hamburger" onClick={() => setMenuOpen(!menuOpen)}>
+      <button className="hamburger" onClick={() => setMenuOpen(!menuOpen)} aria-label="Toggle menu">
         {menuOpen ? '✕' : '☰'}
       </button>
     </nav>

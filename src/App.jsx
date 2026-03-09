@@ -1,8 +1,10 @@
 import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom';
 import { AuthProvider, useAuth } from './context/AuthContext';
 import Navbar from './components/Navbar';
+import Footer from './components/Footer';
 import Home from './pages/Home';
 import Doctors from './pages/Doctors';
+import DoctorProfile from './pages/DoctorProfile';
 import Appointments from './pages/Appointments';
 import HealthRecords from './pages/HealthRecords';
 import Login from './pages/Login';
@@ -23,6 +25,7 @@ function App() {
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/doctors" element={<Doctors />} />
+          <Route path="/doctors/:id" element={<DoctorProfile />} />
           <Route path="/login" element={<Login />} />
           <Route path="/register" element={<Register />} />
           <Route path="/appointments" element={
@@ -32,6 +35,7 @@ function App() {
             <ProtectedRoute><HealthRecords /></ProtectedRoute>
           } />
         </Routes>
+        <Footer />
       </BrowserRouter>
     </AuthProvider>
   );
