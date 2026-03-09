@@ -1,7 +1,7 @@
 .auth-page {
   display: flex; align-items: center; justify-content: center;
   min-height: 100vh; padding: 2rem;
-  background: linear-gradient(135deg, #F7F3ED 0%, #E8F4F4 100%);
+  background: linear-gradient(135deg, #EBF5FF 0%, #DBEAFE 100%);
 }
 
 .auth-card {
@@ -87,7 +87,7 @@
   background: white; font-family: 'DM Sans', sans-serif; font-size: 0.9rem; font-weight: 600;
   cursor: pointer; color: var(--muted); transition: all 0.2s;
 }
-.role-btn.active { border-color: var(--teal); color: var(--teal); background: rgba(10,110,114,0.06); }
+.role-btn.active { border-color: var(--teal); color: var(--teal); background: rgba(21,101,192,0.06); }
 
 /* 2-step form */
 .reg-steps {

@@ -1,30 +1,30 @@
 /* ── TOP BAR ── */
 .doc-topbar {
-  background: var(--deep);
+  background: var(--teal);
   padding: 1rem 0;
   position: sticky; top: 70px; z-index: 90;
-  box-shadow: 0 2px 12px rgba(0,0,0,0.15);
+  box-shadow: 0 2px 12px rgba(21,101,192,0.25);
 }
 .doc-search-bar {
   display: flex; gap: 0.75rem; align-items: center;
 }
 .doc-search-input {
   flex: 1; padding: 0.75rem 1.2rem;
-  border: 1.5px solid rgba(255,255,255,0.15); border-radius: 10px;
+  border: 1.5px solid rgba(255,255,255,0.25); border-radius: 10px;
   font-family: 'DM Sans', sans-serif; font-size: 0.95rem;
-  background: rgba(255,255,255,0.08); color: white; outline: none;
+  background: rgba(255,255,255,0.15); color: white; outline: none;
   transition: border-color 0.2s;
 }
-.doc-search-input::placeholder { color: rgba(255,255,255,0.5); }
-.doc-search-input:focus { border-color: var(--teal); }
+.doc-search-input::placeholder { color: rgba(255,255,255,0.6); }
+.doc-search-input:focus { border-color: rgba(255,255,255,0.8); }
 .doc-city-sel {
   padding: 0.75rem 1rem; border-radius: 10px;
-  border: 1.5px solid rgba(255,255,255,0.15);
-  background: rgba(255,255,255,0.08); color: white;
+  border: 1.5px solid rgba(255,255,255,0.25);
+  background: rgba(255,255,255,0.15); color: white;
   font-family: 'DM Sans', sans-serif; font-size: 0.9rem; outline: none;
   cursor: pointer;
 }
-.doc-city-sel option { background: var(--deep); color: white; }
+.doc-city-sel option { background: var(--teal); color: white; }
 
 /* ── LAYOUT ── */
 .doctors-page { background: var(--cream); }
@@ -84,7 +84,7 @@
   border-radius: 16px; align-items: flex-start;
   transition: all 0.2s;
 }
-.doc-card:hover { transform: translateY(-2px); box-shadow: 0 8px 30px rgba(10,110,114,0.1); }
+.doc-card:hover { transform: translateY(-2px); box-shadow: 0 8px 30px rgba(21,101,192,0.12); }
 
 .dc-left { flex-shrink: 0; }
 .dc-avatar {

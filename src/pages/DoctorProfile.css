@@ -113,7 +113,7 @@
 .dpb-fee-type { font-size: 0.78rem; color: var(--muted); text-transform: uppercase; font-weight: 600; margin-bottom: 0.2rem; }
 .dpb-fee { font-size: 1.2rem; font-weight: 700; color: var(--teal); }
 .dpb-selected {
-  background: rgba(10,110,114,0.08); color: var(--teal);
+  background: rgba(21,101,192,0.08); color: var(--teal);
   padding: 0.6rem 0.8rem; border-radius: 8px; font-size: 0.85rem;
 }
 .dpb-note { font-size: 0.75rem; color: var(--muted); text-align: center; margin-top: 0.8rem; }

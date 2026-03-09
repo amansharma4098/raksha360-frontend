@@ -1,5 +1,5 @@
 .footer {
-  background: var(--deep);
+  background: #0D2137;
   color: rgba(255,255,255,0.7);
   padding-top: 4rem;
 }
@@ -27,7 +27,7 @@
   font-size: 0.8rem; font-weight: 700; text-decoration: none;
   transition: all 0.2s; border: 1px solid rgba(255,255,255,0.1);
 }
-.social-icon:hover { background: var(--teal); color: white; border-color: var(--teal); }
+.social-icon:hover { background: var(--teal-light); color: white; border-color: var(--teal-light); }
 
 .footer-col h4 {
   font-size: 0.85rem; font-weight: 700; color: white;

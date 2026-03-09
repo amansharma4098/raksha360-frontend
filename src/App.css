@@ -1,19 +1,19 @@
 @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500;600&display=swap');
 
 :root {
-  --cream: #F7F3ED;
-  --deep: #141420;
-  --teal: #0A6E72;
-  --teal-light: #12967A;
-  --gold: #C8A84B;
+  --cream: #EBF5FF;
+  --deep: #0D2137;
+  --teal: #1565C0;
+  --teal-light: #42A5F5;
+  --gold: #0288D1;
   --muted: #6B6B80;
   --white: #FFFFFF;
   --red: #E05555;
   --card: #FFFFFF;
-  --border: rgba(0,0,0,0.08);
+  --border: rgba(21,101,192,0.12);
   --shadow-sm: 0 2px 8px rgba(0,0,0,0.06);
   --shadow-md: 0 4px 20px rgba(0,0,0,0.08);
-  --shadow-lg: 0 12px 40px rgba(10,110,114,0.12);
+  --shadow-lg: 0 12px 40px rgba(21,101,192,0.15);
 }
 
 * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -44,11 +44,11 @@ body {
   text-decoration: none;
 }
 .btn-primary { background: var(--teal); color: white; }
-.btn-primary:hover { background: var(--teal-light); transform: translateY(-2px); box-shadow: 0 8px 24px rgba(10,110,114,0.3); }
+.btn-primary:hover { background: var(--teal-light); transform: translateY(-2px); box-shadow: 0 8px 24px rgba(21,101,192,0.35); }
 .btn-outline { background: transparent; color: var(--teal); border: 2px solid var(--teal); }
 .btn-outline:hover { background: var(--teal); color: white; }
 .btn-gold { background: var(--gold); color: var(--deep); }
-.btn-gold:hover { background: #dbb855; transform: translateY(-2px); }
+.btn-gold:hover { background: #0277bd; transform: translateY(-2px); }
 .btn-sm { padding: 0.5rem 1.2rem; font-size: 0.85rem; }
 .btn-full { width: 100%; justify-content: center; border-radius: 12px; padding: 0.9rem; }
 .btn-danger { background: transparent; color: var(--red); border: 1.5px solid var(--red); }
@@ -90,10 +90,10 @@ body {
   font-size: 0.75rem;
   font-weight: 600;
 }
-.badge-teal { background: rgba(10,110,114,0.1); color: var(--teal); }
-.badge-gold { background: rgba(200,168,75,0.15); color: #8a7030; }
+.badge-teal { background: rgba(21,101,192,0.1); color: var(--teal); }
+.badge-gold { background: rgba(2,136,209,0.12); color: #0277bd; }
 .badge-red { background: rgba(224,85,85,0.1); color: var(--red); }
-.badge-green { background: rgba(18,150,122,0.1); color: var(--teal-light); }
+.badge-green { background: rgba(66,165,245,0.12); color: var(--teal-light); }
 .badge-blue { background: rgba(59,130,246,0.1); color: #3b82f6; }
 
 /* ── PAGE WRAPPER ── */
@@ -201,7 +201,7 @@ body {
 /* ── VERIFIED BADGE ── */
 .verified-chip {
   display: inline-flex; align-items: center; gap: 0.3rem;
-  background: rgba(18,150,122,0.1);
+  background: rgba(66,165,245,0.12);
   color: var(--teal-light);
   padding: 0.2rem 0.7rem;
   border-radius: 50px;
